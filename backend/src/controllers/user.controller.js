@@ -34,7 +34,7 @@ const registerUser = async (req, res) =>
 
 
     } catch (error) {
-        res.status(500).json({ message: "Internal server error", error: error.message });
+        res.status(500).json({ message: "Internal server error", error });
     }
 }
 
@@ -76,7 +76,7 @@ const loginUser = async (req, res) =>
     } catch (error) {
         res.status().json(
             {
-                message: "Internal Server Error"
+                message: "Internal Server Error", error
             })
     }
 }
